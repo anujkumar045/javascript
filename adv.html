@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script>
+        // function display(){
+        //     alert("This is onclick example")
+        // }
+    </script>
+    <script>
+        // function myData(){
+        //     document.getElementById("demo").innerHTML+="We learn JS!";
+        // }
+        // function display(){
+        //     setInterval(myData,1000)
+        // }
+        var myInterval;
+        function proStart(){
+            document.getElementById("demo").innerHTML+="We learn JS!";
+        }
+        function myStart(){
+            myInterval =setInterval(proStart,1000)
+        }
+        function myStop(){
+            clearInterval(myInterval)
+        }
+    </script>
+</head>
+<body>
+    <!-- <button onmouseout="display()">Click here</button> -->
+    <!-- <button onclick="display()">Click here</button> -->
+     <!-- <button onmouseover="display()">Click here</button> -->
+      <!-- <button onfocus="display()">Click here</button> -->
+<!-- <button onclick="display()">Click here</button>
+<p id="demo">Welcome</p> -->
+<button onclick="myStart()">Start!</button>
+<button onclick="myStop()">Stop!</button>
+<p id="demo">Welcome</p>
+</body>
+</html> --> -->
